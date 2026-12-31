@@ -1,0 +1,15 @@
+S-Guard 0.8.0 source snapshot (versionCode 26)
+Package: local.sguard.recovery
+Recovery ADB: paired local wireless debugging, mDNS discovery
+Android compile/target SDK: 35, min SDK: 30
+Android Gradle Plugin: 9.2.0
+Gradle: 9.4.1
+Build Tools: 35.0.0
+JDK requirement: 17+
+Permissions: WRITE_SECURE_SETTINGS, DUMP, INTERNET, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE, POST_NOTIFICATIONS
+Special access: notification listener
+Notification/status IPC: 127.0.0.1:47744, mutual nonce-based HMAC-SHA256 authentication
+Shell protection: setProcessImportant + permission-free exported main-process provider references
+UI: card layout with status badges, light/dark themes, adaptive shield icon
+ADB activation: ACTIVATE_ADB.ps1 -AdbPath <adb.exe> -Serial <device>
+Build: BUILD_LOCAL.ps1 -OutputApk <apk> -SigningDir <your signing dir> (key generated on first build, keep it private)

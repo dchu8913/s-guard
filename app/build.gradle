@@ -1,0 +1,28 @@
+﻿plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'local.sguard.recovery'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'local.sguard.recovery'
+        minSdk 30
+        targetSdk 35
+        versionCode 26
+        versionName '0.8.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
